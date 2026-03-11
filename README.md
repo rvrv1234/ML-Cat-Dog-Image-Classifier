@@ -7,7 +7,7 @@ The goal of this exercise was to build and train a Convolutional Neural Network 
 
 ## Files in this Repository
 * `fcc_cat_dog.ipynb`: The Google Colab notebook containing the data exploration, image preprocessing, model training, and evaluation steps required to pass the certification testing script.
-* `cat_dog_classifier.keras`: The fully trained CNN model exported in the native Keras format.
+* `cat_dog_classifier.keras`: The fully trained CNN model. **(Note: Due to its file size, this model is hosted in the "Releases" section on the right side of this repository).**
 
 ## Technology Stack
 * Python
