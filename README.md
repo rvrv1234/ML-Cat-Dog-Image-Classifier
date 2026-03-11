@@ -1,2 +1,15 @@
-# ML-Cat-Dog-Image-Classifier
-A Convolutional Neural Network (CNN) built with TensorFlow and Keras to classify images of cats and dogs.
+# Cat and Dog Image Classifier
+
+This repository contains a deep learning computer vision model built as a project for the **Machine Learning with Python Certification** by freeCodeCamp.
+
+## Project Overview
+The goal of this exercise was to build and train a Convolutional Neural Network (CNN) capable of accurately classifying images of cats and dogs. It demonstrates practical skills in computer vision, handling large datasets with Image Data Generators, and designing deep learning architectures.
+
+## Files in this Repository
+* `fcc_cat_dog.ipynb`: The Google Colab notebook containing the data exploration, image preprocessing, model training, and evaluation steps required to pass the certification testing script.
+* `cat_dog_classifier.keras`: The fully trained CNN model exported in the native Keras format.
+
+## Technology Stack
+* Python
+* TensorFlow / Keras (CNNs, ImageDataGenerator)
+* Matplotlib & OS
